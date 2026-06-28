@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #f8fafc; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+
+@layer components {
+  .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,.02)]; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-sm text-slate-800 outline-none transition placeholder:text-slate-300 focus:border-violet-400 focus:ring-4 focus:ring-violet-50; }
+  .select { @apply rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-xs text-slate-500 outline-none; }
+  .btn-primary { @apply inline-flex items-center gap-2 rounded-xl bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-violet-200 transition hover:bg-violet-700; }
+  .btn-secondary { @apply inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-50; }
+  .section-title { @apply text-base font-bold text-slate-900; }
+  .section-subtitle { @apply mt-1 text-xs text-slate-400; }
+  .pager { @apply grid h-8 w-8 place-items-center rounded-lg border border-slate-200 hover:bg-slate-50; }
+  .icon-box { @apply grid h-11 w-11 place-items-center rounded-xl; }
+  .icon-box.small { @apply h-9 w-9; }
+  .icon-box.violet { @apply bg-violet-50 text-violet-600; }
+  .icon-box.blue { @apply bg-blue-50 text-blue-600; }
+  .icon-box.emerald { @apply bg-emerald-50 text-emerald-600; }
+  .icon-box.amber { @apply bg-amber-50 text-amber-600; }
+  .icon-box.rose { @apply bg-rose-50 text-rose-600; }
+}
+
+.scrollbar { scrollbar-width: thin; scrollbar-color: #e2e8f0 transparent; }
